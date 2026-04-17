@@ -8,13 +8,15 @@ Fits hazard models to stop and start transitions in clustering *Pristomyrmex pun
 
 ## Dataset
 
-Raw videos, 60 Hz tracked positions, and 10 Hz processed trajectories are deposited on Zenodo: **[DOI: to be added]**.
+Time-lapse videos, 60 Hz tracked positions, and 10 Hz processed trajectories are deposited on Zenodo:
+
+**DOI:** [10.5281/zenodo.19630797](https://doi.org/10.5281/zenodo.19630797) - https://zenodo.org/records/19630797
 
 Download the archives into `data/` under this repo root (see [analysis/README.md](analysis/README.md) for the exact layout the pipeline expects).
 
 ## Quick start
 
-Using pixi (recommended — handles JAX and all scientific dependencies):
+Using pixi (recommended - handles JAX and all scientific dependencies):
 
 ```bash
 pixi install
@@ -51,7 +53,8 @@ If you use this code or data, please cite both the paper and the Zenodo dataset:
   title     = {Ant-arena tracking dataset: {\it Pristomyrmex punctatus}, three colonies},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {[to be assigned on publish]}
+  doi       = {10.5281/zenodo.19630797},
+  url       = {https://zenodo.org/records/19630797}
 }
 ```
 
