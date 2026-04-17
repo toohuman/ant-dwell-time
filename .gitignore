@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Project
+data/
+*.pkl
+*.parquet
+*.h5
+*.hdf5
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+.env
+
+# Pixi
+.pixi/
+
+# pixi environments
+.pixi
+*.egg-info
